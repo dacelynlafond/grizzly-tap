@@ -1,4 +1,5 @@
 import bar
+import alerts
 import reports
 import simulation
 
@@ -10,7 +11,7 @@ def show_menu():
     print("3. Add/Restock Item")
     print("4. Show Low Stock Alerts")
     print("5. Sales Report")
-    print("6. Run Game Day Staffing Simulation")
+    print("6. Run Staffing and Inventory Simulation")
     print("7. Show Charts")
     print("8. Save and Exit")
 
@@ -29,12 +30,12 @@ def main():
             bar.record_order()
         elif choice == "3":
             bar.add_or_update_item()
-        elif choice in ["4",]:
-            print("Coming soon")
+        elif choice == "4":
+            alerts.low_stock_alert(bar.inventory)
         elif choice == "5":
             reports.show_sales_report(bar.sales)
         elif choice == "6":
-            simulation.run_simulation()
+            simulation.run_simulation(bar.inventory)
         elif choice == "7":
             reports.show_charts(bar.sales)
         elif choice == "8":
