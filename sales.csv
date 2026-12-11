@@ -1,12 +1,40 @@
 date,item,quantity,total,game_day
+2026-10-05,soda,5,15.0,no
 2026-11-07,wings,6,75.0,no
-2026-11-07,beer,10,60.0,no
-2026-11-08,burger,4,44.0,no
+2026-11-07,draft beer,10,65.0,no
+2026-11-08,burgers,4,56.0,no
+2026-11-08,wings,10,125.0,no
 2026-11-10,nachos,5,45.0,no
-2026-11-12,fries,8,44.0,no
+2026-11-12,fries,8,48.0,no
 2026-11-14,wings,25,312.5,yes
-2026-11-14,beer,40,240.0,yes
+2026-11-14,draft beer,40,260.0,yes
 2026-11-14,nachos,15,135.0,yes
 2026-11-14,sliders,12,126.0,yes
 2026-11-15,pizza,9,126.0,yes
-2026-01-01,pretzels,2,15.0,yes
+2026-12-03,draft beer,30,195.0,no
+2026-12-04,fries,60,360.0,yes
+2026-12-06,soda,65,195.0,yes
+2026-12-10,wings,30,375.0,yes
+2026-12-03,fries,15,90.0,no
+2026-12-06,sliders,10,105.0,no
+2026-12-10,burgers,10,140.0,yes
+2026-12-10,draft beer,15,97.5,yes
+2026-12-09,pizza,2,28.0,no
+2026-12-09,soda,8,24.0,no
+2026-12-08,pretzels,4,30.0,no
+2026-12-08,mozzarella sticks,10,85.0,no
+2026-12-07,nachos,5,45.0,no
+2026-12-07,chicken sandwich,2,26.0,no
+2026-12-06,pitcher,3,54.0,yes
+2026-12-06,burgers,15,210.0,yes
+2026-12-05,sliders,10,105.0,yes
+2026-12-05,pretzels,20,150.0,yes
+2026-12-04,draft beer,20,130.0,no
+2026-12-04,wings,30,375.0,no
+2026-12-11,wings,20,250.0,no
+2026-12-11,draft beer,20,130.0,no
+2026-12-03,draft beer,40,260.0,yes
+2026-12-03,pitcher,20,360.0,yes
+2026-12-02,soda,40,120.0,no
+2026-12-10,pizza,14,196.0,yes
+2026-12-11,pizza,10,140.0,no

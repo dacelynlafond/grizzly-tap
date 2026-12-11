@@ -1,11 +1,13 @@
 item,price,cost,quantity,reorder
-wings,12.5,5.0,100,30
-nachos,9.0,3.0,55,15
-burgers,14.0,6.0,40,10
-soda,3.0,0.75,80,20
-fries,6.0,1.5,90,25
-pretzels,7.5,2.25,48,12
-chicken sandwich,13.0,5.5,35,10
-draft beer,6.5,2.0,120,40
-pitcher,18.0,6.5,30,8
-mozzarella sticks,8.5,2.75,50,15
+wings,12.5,5.0,140,30
+nachos,9.0,3.0,50,15
+burgers,14.0,6.0,15,10
+soda,3.0,0.75,32,20
+fries,6.0,1.5,15,25
+pretzels,7.5,2.25,34,12
+chicken sandwich,13.0,5.5,33,10
+draft beer,6.5,2.0,95,40
+pitcher,18.0,6.5,17,8
+mozzarella sticks,8.5,2.75,40,15
+sliders,10.5,4.0,20,10
+pizza,14.0,5.0,4,8
